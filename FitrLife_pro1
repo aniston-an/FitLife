@@ -40,45 +40,5 @@ public class Client {
         System.out.println("--------------------------");
     }
 }
-//
-package fit_life;
-import java.util.Scanner;
 
-public class Main {
-    public static void main(String[] args) {
-        Scanner input = new Scanner(System.in);
-        String again = "yes";
-
-        System.out.println("FITLIFE TRAINING CENTER");
-
-        while (again.equalsIgnoreCase("yes")) {
-
-            Client client = new Client(); // default constructor
-
-            System.out.print("Enter client name: ");
-            client.name = input.nextLine();
-
-            System.out.print("Enter fitness level (Beginner/Intermediate/Advanced): ");
-            client.fitnessLevel = input.nextLine();
-
-            System.out.print("Enter fitness class (Beginner/Intermediate/Advanced): ");
-            client.fitnessClass = input.nextLine();
-
-            System.out.print("Enter number of workshops: ");
-            client.workshops = input.nextInt();
-
-            System.out.print("Enter personal training hours per week: ");
-            client.trainingHours = input.nextInt();
-            input.nextLine();
-
-            client.displayDetails();
-
-            System.out.print("Do you want to add another client? (yes/no): ");
-            again = input.nextLine();
-        }
-
-        System.out.println("Thank you for using FitLife System & Have a good day!");
-        input.close();
-    }
-}
 
